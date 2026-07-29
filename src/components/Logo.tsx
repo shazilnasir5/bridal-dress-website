@@ -1,6 +1,6 @@
 import React from 'react';
 
-const LOGO_SRC = '/src/assets/images/wear_share_logo_1785322227651.jpg';
+const LOGO_SRC = '/assets/images/wear_share_logo_1785322227651.jpg';
 
 interface LogoProps {
   className?: string;

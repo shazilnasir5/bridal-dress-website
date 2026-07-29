@@ -16,7 +16,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onExplore, onOpenHowItWo
       {/* Background Hero Image */}
       <div className="absolute inset-0 opacity-30 mix-blend-luminosity">
         <img
-          src="/src/assets/images/bridal_wear_hero_1785321030512.jpg"
+          src="/assets/images/bridal_wear_hero_1785321030512.jpg"
           alt="Pakistani Couture Wear & Share"
           className="w-full h-full object-cover object-center scale-105 transform transition-transform duration-10000"
           referrerPolicy="no-referrer"

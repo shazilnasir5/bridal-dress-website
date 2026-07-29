@@ -11,9 +11,9 @@ export const OUTFITS_DATA: Outfit[] = [
     isTrending: true,
     rating: 4.95,
     reviewsCount: 28,
-    image: '/src/assets/images/bridal_wear_hero_1785321030512.jpg',
+    image: '/assets/images/bridal_wear_hero_1785321030512.jpg',
     galleryImages: [
-      '/src/assets/images/bridal_wear_hero_1785321030512.jpg',
+      '/assets/images/bridal_wear_hero_1785321030512.jpg',
       'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&q=80&w=1000',
       'https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&q=80&w=1000'
     ],
@@ -47,9 +47,9 @@ export const OUTFITS_DATA: Outfit[] = [
     isTrending: true,
     rating: 4.9,
     reviewsCount: 34,
-    image: '/src/assets/images/party_wear_banner_1785321046405.jpg',
+    image: '/assets/images/party_wear_banner_1785321046405.jpg',
     galleryImages: [
-      '/src/assets/images/party_wear_banner_1785321046405.jpg',
+      '/assets/images/party_wear_banner_1785321046405.jpg',
       'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&q=80&w=1000',
       'https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&q=80&w=1000'
     ],
@@ -83,9 +83,9 @@ export const OUTFITS_DATA: Outfit[] = [
     isTrending: false,
     rating: 4.88,
     reviewsCount: 19,
-    image: '/src/assets/images/formal_wear_banner_1785321062364.jpg',
+    image: '/assets/images/formal_wear_banner_1785321062364.jpg',
     galleryImages: [
-      '/src/assets/images/formal_wear_banner_1785321062364.jpg',
+      '/assets/images/formal_wear_banner_1785321062364.jpg',
       'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=80&w=1000'
     ],
     description: 'Ethereal blush pink organza angrakha shirt detailed with hand-rendered floral silk threadwork, freshwater pearls, and delicate tassels. Paired with a crushed silk sharara.',
