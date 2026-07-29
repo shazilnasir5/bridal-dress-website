@@ -1,0 +1,6 @@
+{
+  "name": "Wear & Share | Luxury Outfit Rental & Retail",
+  "description": "Exclusive Pakistani bridal, party, and formal wear for sale and rent with seamless booking, custom sizing, and instant WhatsApp inquiry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
